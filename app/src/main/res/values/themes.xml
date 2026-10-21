@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.CanvasJetpackCompose" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <!-- พื้นหลังของ Splash Screen -->
+        <item name="windowSplashScreenBackground">#FFFFFF</item>
+
+        <!-- ✅ เปลี่ยน Logo ตรงนี้เป็นไฟล์ Graffiti ของคุณ -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/outline_format_paint_24</item>
+
+        <!-- กำหนด Theme ที่จะใช้หลังจาก Splash Screen หายไป -->
+        <item name="postSplashScreenTheme">@style/Theme.CanvasJetpackCompose</item>
+    </style>
+</resources>
